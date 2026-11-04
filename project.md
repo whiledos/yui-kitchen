@@ -51,20 +51,25 @@ app/src/main/res/  values/strings.xml (усі тексти), font/, xml/
 app/src/test/      юніт-тести пошуку, фільтрів, кількостей, категорій
 ```
 
+## Дизайн-бібліотека yui-design
+
+Тема, палітра, шрифти (Rubik/Nunito/Lobster), кнопки, поля, чіпи, порожній стан, форми-«печивинки», хвилястий прогрес і модифікатори анімацій винесені в окремий приватний репозиторій `whileAI/yui-design` (пакет `xyz.whiledo.yui.design`). Підключено як git submodule `yui-design/` + `includeBuild("yui-design")`. Шрифти з коду застосунку: `xyz.whiledo.yui.design.R.font.*`. Після `git clone` потрібен `--recurse-submodules`. Зміни в бібліотеці: коміт і push у `yui-design`, потім коміт нового вказівника сабмодуля тут.
+
 ## Збірка
 
 ```powershell
 $env:JAVA_HOME = 'C:\Program Files\Android\Android Studio\jbr'
 .\gradlew.bat assembleDebug testDebugUnitTest
-.\gradlew.bat assembleRelease        # потрібні змінні KITCHEN_KEYSTORE, KITCHEN_KEYSTORE_PASSWORD
+.\gradlew.bat assembleRelease        # потрібні змінні YUIPEACHY_KEYSTORE, YUIPEACHY_KEYSTORE_PASSWORD
 ```
 
 APK: `app/build/outputs/apk/release/app-release.apk`.
 
 ## Підпис релізу
 
-- Ключ: `C:\Users\AeiAe\.android\kitchen-signing\kitchen-release.jks` (alias `kitchen`).
-- Шлях і пароль — у змінних середовища користувача `KITCHEN_KEYSTORE` та `KITCHEN_KEYSTORE_PASSWORD`; у файлах проєкту пароля немає.
+- Ключ (спільний для YuiPeachy): `C:\Users\AeiAe\.android\yuipeachy.jks` (alias `yuipeachy`).
+- Шлях і пароль — у змінних середовища користувача `YUIPEACHY_KEYSTORE` та `YUIPEACHY_KEYSTORE_PASSWORD`; у файлах проєкту пароля немає.
+- Раніше застосунок підписувався ключем `kitchen-signing\kitchen-release.jks` (alias `kitchen`). Версії, підписані ним, не оновлюються поверх підписаних новим ключем — потрібне перевстановлення.
 - **Без цього ключа й пароля оновити встановлений застосунок неможливо** — лише перевстановити з втратою даних. Резервної копії ключа поки немає.
 
 ## Відомі нюанси

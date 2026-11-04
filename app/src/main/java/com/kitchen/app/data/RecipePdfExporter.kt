@@ -18,6 +18,7 @@ import android.text.TextPaint
 import android.text.TextUtils
 import androidx.core.content.FileProvider
 import com.kitchen.app.R
+import xyz.whiledo.yui.design.R as YuiR
 import com.kitchen.app.domain.Category
 import com.kitchen.app.domain.UnitType
 import com.kitchen.app.domain.amountText
@@ -77,12 +78,12 @@ class RecipePdfExporter(
         private val burgundy = 0xFF4A1228.toInt()
         private val muted = 0xFF7A3E55.toInt()
 
-        private val rubikBold = res.getFont(R.font.rubik_bold)
-        private val rubikSemi = res.getFont(R.font.rubik_semibold)
-        private val nunito = res.getFont(R.font.nunito_regular)
-        private val nunitoSemi = res.getFont(R.font.nunito_semibold)
-        private val nunitoBold = res.getFont(R.font.nunito_bold)
-        private val lobster = res.getFont(R.font.lobster)
+        private val rubikBold = res.getFont(YuiR.font.rubik_bold)
+        private val rubikSemi = res.getFont(YuiR.font.rubik_semibold)
+        private val nunito = res.getFont(YuiR.font.nunito_regular)
+        private val nunitoSemi = res.getFont(YuiR.font.nunito_semibold)
+        private val nunitoBold = res.getFont(YuiR.font.nunito_bold)
+        private val lobster = res.getFont(YuiR.font.lobster)
 
         private val fill = Paint(Paint.ANTI_ALIAS_FLAG)
         private val stroke = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = 1f; color = border }

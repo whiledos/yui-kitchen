@@ -77,13 +77,13 @@ import androidx.compose.ui.unit.dp
 import com.kitchen.app.R
 import com.kitchen.app.domain.Category
 import com.kitchen.app.domain.UnitType
-import com.kitchen.app.ui.components.CompactButton
-import com.kitchen.app.ui.components.KitchenFilterChip
-import com.kitchen.app.ui.components.KitchenTextField
-import com.kitchen.app.ui.components.PrimaryButton
+import xyz.whiledo.yui.design.components.CompactButton
+import xyz.whiledo.yui.design.components.YuiFilterChip
+import xyz.whiledo.yui.design.components.YuiTextField
+import xyz.whiledo.yui.design.components.PrimaryButton
 import com.kitchen.app.ui.components.RecipeImage
-import com.kitchen.app.ui.components.SecondaryButton
-import com.kitchen.app.ui.theme.extra
+import xyz.whiledo.yui.design.components.SecondaryButton
+import xyz.whiledo.yui.design.theme.extra
 import sh.calvin.reorderable.ReorderableItem
 import sh.calvin.reorderable.rememberReorderableLazyListState
 
@@ -178,7 +178,7 @@ fun EditScreen(
                 )
             }
             item(key = "title") {
-                KitchenTextField(
+                YuiTextField(
                     value = vm.title,
                     onValueChange = vm::onTitle,
                     label = stringResource(R.string.field_title),
@@ -193,7 +193,7 @@ fun EditScreen(
                     Spacer(Modifier.height(8.dp))
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                         Category.entries.forEach { category ->
-                            KitchenFilterChip(
+                            YuiFilterChip(
                                 label = stringResource(category.labelRes),
                                 selected = category in vm.categories,
                                 icon = category.icon,
@@ -208,7 +208,7 @@ fun EditScreen(
             }
             item(key = "time") {
                 Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.Top) {
-                    KitchenTextField(
+                    YuiTextField(
                         value = vm.time,
                         onValueChange = vm::onTime,
                         label = stringResource(R.string.field_time),
@@ -216,7 +216,7 @@ fun EditScreen(
                         modifier = Modifier.weight(1f),
                         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Next),
                     )
-                    KitchenTextField(
+                    YuiTextField(
                         value = vm.temperature,
                         onValueChange = vm::onTemperature,
                         label = stringResource(R.string.field_temperature),
@@ -227,7 +227,7 @@ fun EditScreen(
                 }
             }
             item(key = "description") {
-                KitchenTextField(
+                YuiTextField(
                     value = vm.description,
                     onValueChange = vm::onDescription,
                     label = stringResource(R.string.field_description),
@@ -238,7 +238,7 @@ fun EditScreen(
                 )
             }
             item(key = "notes") {
-                KitchenTextField(
+                YuiTextField(
                     value = vm.notes,
                     onValueChange = vm::onNotes,
                     label = stringResource(R.string.field_notes),
@@ -294,7 +294,7 @@ fun EditScreen(
                                     color = MaterialTheme.colorScheme.primary,
                                     modifier = Modifier.padding(top = 4.dp, bottom = 6.dp),
                                 )
-                                KitchenTextField(
+                                YuiTextField(
                                     value = step.text,
                                     onValueChange = { vm.updateStep(index, it) },
                                     label = stringResource(R.string.step_hint),
@@ -402,7 +402,7 @@ private fun IngredientCard(
     ) {
         Column(Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Row(verticalAlignment = Alignment.Top) {
-                KitchenTextField(
+                YuiTextField(
                     value = draft.name,
                     onValueChange = { onChange(draft.copy(name = it)) },
                     label = stringResource(R.string.ingredient_name),
@@ -415,7 +415,7 @@ private fun IngredientCard(
                 }
             }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.Top) {
-                KitchenTextField(
+                YuiTextField(
                     value = if (draft.unit == UnitType.TO_TASTE) "" else draft.quantity,
                     onValueChange = { onChange(draft.copy(quantity = it)) },
                     label = stringResource(R.string.ingredient_quantity),

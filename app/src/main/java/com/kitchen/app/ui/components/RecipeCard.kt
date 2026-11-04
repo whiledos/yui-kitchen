@@ -1,5 +1,8 @@
 package com.kitchen.app.ui.components
 
+import xyz.whiledo.yui.design.components.pressClickable
+import xyz.whiledo.yui.design.components.sharedPhoto
+
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -40,8 +43,7 @@ import androidx.compose.ui.unit.dp
 import com.kitchen.app.R
 import com.kitchen.app.domain.RecipeRow
 import com.kitchen.app.domain.Search
-import com.kitchen.app.ui.theme.extra
-
+import xyz.whiledo.yui.design.theme.extra
 @Composable
 fun highlighted(text: String, query: String): AnnotatedString {
     val color = MaterialTheme.colorScheme.primary

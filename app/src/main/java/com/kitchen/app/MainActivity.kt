@@ -14,9 +14,9 @@ import androidx.compose.runtime.collectAsState
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.lifecycleScope
 import com.kitchen.app.ui.nav.KitchenNavHost
-import com.kitchen.app.ui.theme.KitchenTheme
-import com.kitchen.app.ui.theme.ThemeMode
-import com.kitchen.app.ui.theme.isDark
+import xyz.whiledo.yui.design.theme.YuiTheme
+import xyz.whiledo.yui.design.theme.ThemeMode
+import xyz.whiledo.yui.design.theme.isDark
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.stateIn
 
@@ -42,7 +42,7 @@ class MainActivity : ComponentActivity() {
                 )
                 onDispose {}
             }
-            KitchenTheme(resolved) {
+            YuiTheme(resolved) {
                 Surface(color = MaterialTheme.colorScheme.background) {
                     KitchenNavHost(container.settings)
                 }

@@ -81,19 +81,18 @@ import com.kitchen.app.data.IngredientEntity
 import com.kitchen.app.data.RecipeWithDetails
 import com.kitchen.app.domain.Category
 import com.kitchen.app.domain.UnitType
-import com.kitchen.app.ui.components.CompactButton
-import com.kitchen.app.ui.components.CookieShape
+import xyz.whiledo.yui.design.components.CompactButton
+import xyz.whiledo.yui.design.components.CookieShape
 import com.kitchen.app.ui.components.HeartButton
-import com.kitchen.app.ui.components.PrimaryButton
+import xyz.whiledo.yui.design.components.PrimaryButton
 import com.kitchen.app.ui.components.RecipeImage
 import com.kitchen.app.ui.components.amountText
 import com.kitchen.app.ui.components.cookedText
 import com.kitchen.app.ui.components.formatMinutes
-import com.kitchen.app.ui.components.sharedPhoto
-import com.kitchen.app.ui.theme.QuantityStyle
-import com.kitchen.app.ui.theme.RubikFamily
-import com.kitchen.app.ui.theme.extra
-
+import xyz.whiledo.yui.design.components.sharedPhoto
+import xyz.whiledo.yui.design.theme.QuantityStyle
+import xyz.whiledo.yui.design.theme.RubikFamily
+import xyz.whiledo.yui.design.theme.extra
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DetailsScreen(

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">YuiPeachy</string>
+    <string name="app_name" translatable="false">Kitchen</string>
 
     <!-- Загальне -->
     <string name="cancel">Скасувати</string>
@@ -207,7 +207,7 @@
     <string name="import_merge">Додати до наявних</string>
     <string name="import_replace">Замінити всі рецепти</string>
     <string name="import_replace_hint">Наявні рецепти й фото на цьому телефоні буде видалено.</string>
-    <string name="import_failed">Не вдалося прочитати файл. Переконайтеся, що це файл, створений у YuiPeachy.</string>
+    <string name="import_failed">Не вдалося прочитати файл. Переконайтеся, що це файл, створений у Kitchen.</string>
 
     <!-- Одиниці -->
     <string name="unit_g">г</string>

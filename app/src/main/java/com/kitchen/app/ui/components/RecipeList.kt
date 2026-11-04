@@ -1,5 +1,7 @@
 package com.kitchen.app.ui.components
 
+import xyz.whiledo.yui.design.components.enterAnimation
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.padding

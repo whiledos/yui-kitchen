@@ -19,8 +19,8 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import com.kitchen.app.container
 import com.kitchen.app.data.SettingsStore
-import com.kitchen.app.ui.components.LocalAnimatedVisibilityScope
-import com.kitchen.app.ui.components.LocalSharedTransitionScope
+import xyz.whiledo.yui.design.components.LocalAnimatedVisibilityScope
+import xyz.whiledo.yui.design.components.LocalSharedTransitionScope
 import com.kitchen.app.ui.cooking.CookingScreen
 import com.kitchen.app.ui.cooking.CookingViewModel
 import com.kitchen.app.ui.details.DetailsScreen

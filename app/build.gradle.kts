@@ -33,15 +33,16 @@ android {
     }
 
     // Ключ підпису береться зі змінних середовища; пароль ніколи не потрапляє у файли проєкту.
-    val keystorePath: String? = System.getenv("KITCHEN_KEYSTORE")
-    val keystorePassword: String? = System.getenv("KITCHEN_KEYSTORE_PASSWORD")
+    // Общий ключ YuiPeachy: ~/.android/yuipeachy.jks, alias «yuipeachy».
+    val keystorePath: String? = System.getenv("YUIPEACHY_KEYSTORE")
+    val keystorePassword: String? = System.getenv("YUIPEACHY_KEYSTORE_PASSWORD")
     val hasSigning = !keystorePath.isNullOrBlank() && !keystorePassword.isNullOrBlank()
     if (hasSigning) {
         signingConfigs {
             create("release") {
                 storeFile = file(keystorePath!!)
                 storePassword = keystorePassword
-                keyAlias = "kitchen"
+                keyAlias = "yuipeachy"
                 keyPassword = keystorePassword
             }
         }
@@ -65,6 +66,7 @@ room {
 }
 
 dependencies {
+    implementation("xyz.whiledo.yui:yui-design")
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.ui.graphics)

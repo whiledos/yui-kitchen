@@ -1,0 +1,3 @@
+[submodule "yui-design"]
+	path = yui-design
+	url = https://git.whiledo.xyz/whileAI/yui-design.git

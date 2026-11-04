@@ -65,11 +65,10 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.kitchen.app.R
 import com.kitchen.app.domain.Category
-import com.kitchen.app.ui.components.EmptyState
-import com.kitchen.app.ui.components.KitchenFilterChip
+import xyz.whiledo.yui.design.components.EmptyState
+import xyz.whiledo.yui.design.components.YuiFilterChip
 import com.kitchen.app.ui.components.RecipeList
-import com.kitchen.app.ui.theme.extra
-
+import xyz.whiledo.yui.design.theme.extra
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
@@ -231,13 +230,13 @@ private fun CategoryChips(selected: Set<Category>, onSelect: (Category?) -> Unit
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalArrangement = Arrangement.spacedBy(2.dp),
     ) {
-        KitchenFilterChip(
+        YuiFilterChip(
             label = stringResource(R.string.all),
             selected = selected.isEmpty(),
             onClick = { onSelect(null) },
         )
         Category.entries.forEach { category ->
-            KitchenFilterChip(
+            YuiFilterChip(
                 label = stringResource(category.labelRes),
                 selected = category in selected,
                 icon = category.icon,

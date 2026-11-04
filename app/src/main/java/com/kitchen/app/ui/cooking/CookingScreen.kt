@@ -52,9 +52,9 @@ import androidx.lifecycle.viewModelScope
 import com.kitchen.app.R
 import com.kitchen.app.data.KitchenRepository
 import com.kitchen.app.data.RecipeWithDetails
-import com.kitchen.app.ui.components.PrimaryButton
-import com.kitchen.app.ui.components.SecondaryButton
-import com.kitchen.app.ui.components.WavyProgressBar
+import xyz.whiledo.yui.design.components.PrimaryButton
+import xyz.whiledo.yui.design.components.SecondaryButton
+import xyz.whiledo.yui.design.components.WavyProgressBar
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn

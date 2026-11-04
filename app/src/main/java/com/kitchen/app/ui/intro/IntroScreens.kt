@@ -64,10 +64,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.runtime.getValue
 import com.kitchen.app.R
-import com.kitchen.app.ui.components.BloomShape
-import com.kitchen.app.ui.components.CookieShape
-import com.kitchen.app.ui.theme.LobsterFamily
-import com.kitchen.app.ui.theme.extra
+import xyz.whiledo.yui.design.components.BloomShape
+import xyz.whiledo.yui.design.components.CookieShape
+import xyz.whiledo.yui.design.theme.LobsterFamily
+import xyz.whiledo.yui.design.theme.extra
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 

@@ -29,10 +29,9 @@ import com.kitchen.app.R
 import com.kitchen.app.domain.Category
 import com.kitchen.app.domain.RecipeFilter
 import com.kitchen.app.domain.TimeFilter
-import com.kitchen.app.ui.components.KitchenFilterChip
-import com.kitchen.app.ui.components.PrimaryButton
-import com.kitchen.app.ui.components.SecondaryButton
-
+import xyz.whiledo.yui.design.components.YuiFilterChip
+import xyz.whiledo.yui.design.components.PrimaryButton
+import xyz.whiledo.yui.design.components.SecondaryButton
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
 @Composable
 fun FilterSheet(
@@ -60,7 +59,7 @@ fun FilterSheet(
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Category.entries.forEach { category ->
                     val selected = category in draft.categories
-                    KitchenFilterChip(
+                    YuiFilterChip(
                         label = stringResource(category.labelRes),
                         selected = selected,
                         icon = category.icon,
@@ -77,7 +76,7 @@ fun FilterSheet(
             SectionTitle(R.string.filter_time)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 TimeFilter.entries.forEach { option ->
-                    KitchenFilterChip(
+                    YuiFilterChip(
                         label = stringResource(option.labelRes),
                         selected = draft.time == option,
                         onClick = { draft = draft.copy(time = option) },
@@ -88,12 +87,12 @@ fun FilterSheet(
 
             SectionTitle(R.string.filter_extra)
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                KitchenFilterChip(
+                YuiFilterChip(
                     label = stringResource(R.string.only_favorites),
                     selected = draft.favoritesOnly,
                     onClick = { draft = draft.copy(favoritesOnly = !draft.favoritesOnly) },
                 )
-                KitchenFilterChip(
+                YuiFilterChip(
                     label = stringResource(R.string.only_cooked),
                     selected = draft.cookedOnly,
                     onClick = { draft = draft.copy(cookedOnly = !draft.cookedOnly) },

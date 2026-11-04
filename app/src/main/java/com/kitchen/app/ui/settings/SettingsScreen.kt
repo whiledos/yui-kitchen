@@ -50,11 +50,10 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.kitchen.app.R
-import com.kitchen.app.ui.components.PrimaryButton
-import com.kitchen.app.ui.components.SecondaryButton
-import com.kitchen.app.ui.theme.ThemeMode
-import com.kitchen.app.ui.theme.extra
-
+import xyz.whiledo.yui.design.components.PrimaryButton
+import xyz.whiledo.yui.design.components.SecondaryButton
+import xyz.whiledo.yui.design.theme.ThemeMode
+import xyz.whiledo.yui.design.theme.extra
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SettingsScreen(vm: SettingsViewModel) {

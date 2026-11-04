@@ -26,7 +26,7 @@ $env:JAVA_HOME = 'C:\Program Files\Android\Android Studio\jbr'
 .\gradlew.bat assembleRelease
 ```
 
-A release build is signed only if `KITCHEN_KEYSTORE` and `KITCHEN_KEYSTORE_PASSWORD` environment variables are set (alias `kitchen`). Without them the release APK is unsigned. The keystore and password are not part of this repository.
+A release build is signed only if `YUIPEACHY_KEYSTORE` and `YUIPEACHY_KEYSTORE_PASSWORD` environment variables are set (alias `yuipeachy`). Without them the release APK is unsigned. The keystore and password are not part of this repository.
 
 Output: `app/build/outputs/apk/release/app-release.apk`.
 

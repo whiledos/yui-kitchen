@@ -6,7 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.kitchen.app.data.BackupManager
 import com.kitchen.app.data.ImportResult
 import com.kitchen.app.data.SettingsStore
-import com.kitchen.app.ui.theme.ThemeMode
+import xyz.whiledo.yui.design.theme.ThemeMode
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow

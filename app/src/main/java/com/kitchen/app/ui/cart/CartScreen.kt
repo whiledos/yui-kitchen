@@ -76,14 +76,14 @@ import com.kitchen.app.R
 import com.kitchen.app.data.CartItemEntity
 import com.kitchen.app.domain.UnitType
 import com.kitchen.app.domain.formatQuantity
-import com.kitchen.app.ui.components.EmptyState
-import com.kitchen.app.ui.components.KitchenTextField
-import com.kitchen.app.ui.components.SecondaryButton
+import xyz.whiledo.yui.design.components.EmptyState
+import xyz.whiledo.yui.design.components.YuiTextField
+import xyz.whiledo.yui.design.components.SecondaryButton
 import com.kitchen.app.ui.components.amountText
-import com.kitchen.app.ui.components.dimmed
-import com.kitchen.app.ui.components.enterAnimation
-import com.kitchen.app.ui.theme.QuantityStyle
-import com.kitchen.app.ui.theme.extra
+import xyz.whiledo.yui.design.components.dimmed
+import xyz.whiledo.yui.design.components.enterAnimation
+import xyz.whiledo.yui.design.theme.QuantityStyle
+import xyz.whiledo.yui.design.theme.extra
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -131,7 +131,7 @@ fun CartScreen(vm: CartViewModel, onGoToRecipes: () -> Unit) {
                 verticalAlignment = Alignment.Top,
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                KitchenTextField(
+                YuiTextField(
                     value = newProduct,
                     onValueChange = { newProduct = it },
                     label = stringResource(R.string.add_product),

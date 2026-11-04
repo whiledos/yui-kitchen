@@ -32,7 +32,7 @@ import androidx.lifecycle.viewModelScope
 import com.kitchen.app.R
 import com.kitchen.app.data.KitchenRepository
 import com.kitchen.app.domain.RecipeRow
-import com.kitchen.app.ui.components.EmptyState
+import xyz.whiledo.yui.design.components.EmptyState
 import com.kitchen.app.ui.components.RecipeList
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
