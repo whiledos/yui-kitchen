@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">YuiPeachy</string>
+
+    <!-- Загальне -->
+    <string name="cancel">Скасувати</string>
+    <string name="save">Зберегти</string>
+    <string name="save_changes">Зберегти зміни</string>
+    <string name="delete">Видалити</string>
+    <string name="edit">Редагувати</string>
+    <string name="done">Готово!</string>
+    <string name="apply">Застосувати</string>
+    <string name="reset">Скинути</string>
+    <string name="clear">Очистити</string>
+    <string name="all">Усі</string>
+    <string name="undo">Повернути</string>
+    <string name="more">Ще</string>
+    <string name="cd_back">Назад</string>
+    <string name="cd_close">Закрити</string>
+    <string name="cd_search">Пошук</string>
+    <string name="cd_clear_search">Очистити пошук</string>
+    <string name="cd_filters">Фільтри</string>
+    <string name="cd_add_favorite">Додати в улюблені</string>
+    <string name="cd_remove_favorite">Прибрати з улюблених</string>
+    <string name="cd_drag_handle">Перетягнути, щоб змінити порядок</string>
+    <string name="cd_recipe_photo">Фото рецепта</string>
+    <string name="cd_no_photo">Рецепт без фото</string>
+
+    <!-- Категорії -->
+    <string name="cat_airfryer">Аерогриль</string>
+    <string name="cat_meat">М\'ясо</string>
+    <string name="cat_soups">Перші</string>
+    <string name="cat_mains">Другі</string>
+    <string name="cat_preserves">Консервація</string>
+    <string name="cat_other">Інші рецепти</string>
+    <string name="cat_salads">Салати</string>
+    <string name="cat_drinks">Напої</string>
+    <string name="cat_baking">Випічка</string>
+    <string name="cat_desserts">Десерти</string>
+
+    <!-- Нижня навігація -->
+    <string name="tab_recipes">Рецепти</string>
+    <string name="tab_favorites">Улюблені</string>
+    <string name="tab_cart">Кошик</string>
+    <string name="tab_settings">Налаштування</string>
+
+    <!-- Онбординг -->
+    <string name="onb1_title">Усі рецепти — в одному місці</string>
+    <string name="onb1_text">Зберігайте свої улюблені страви з фото, інгредієнтами та покроковим приготуванням.</string>
+    <string name="onb2_title">Шукай і готуй крок за кроком</string>
+    <string name="onb2_text">Миттєвий пошук за назвою, інгредієнтами та описом. Режим приготування не гасить екран.</string>
+    <string name="onb3_title">Список покупок — одним дотиком</string>
+    <string name="onb3_text">Додайте всі інгредієнти рецепта в кошик і відмічайте куплене просто в магазині.</string>
+    <string name="onb_start">Почати</string>
+    <string name="onb_skip">Пропустити</string>
+
+    <!-- Рецепти -->
+    <string name="home_title">Рецепти</string>
+    <string name="search_hint">Назва, інгредієнти, кроки…</string>
+    <string name="add_recipe">Додати рецепт</string>
+    <string name="empty_recipes_title">Тут поки порожньо</string>
+    <string name="empty_recipes_text">Додайте свій перший рецепт — і він завжди буде під рукою, навіть без інтернету.</string>
+    <string name="empty_search_title">Нічого не знайдено</string>
+    <string name="empty_search_text">Спробуйте змінити запит або скинути фільтри.</string>
+    <string name="reset_filters">Скинути фільтри</string>
+    <string name="found_in_title">Назва</string>
+    <string name="found_in_description">Опис</string>
+    <string name="found_in_ingredients">Інгредієнти</string>
+    <string name="found_in_notes">Нотатки</string>
+    <string name="found_in_steps">Приготування</string>
+
+    <!-- Фільтри -->
+    <string name="filter_title">Фільтри</string>
+    <string name="filter_category">Категорія</string>
+    <string name="filter_time">Час приготування</string>
+    <string name="filter_extra">Додатково</string>
+    <string name="time_any">Будь-який</string>
+    <string name="time_under_30">До 30 хв</string>
+    <string name="time_under_60">До 1 год</string>
+    <string name="time_over_60">Понад 1 год</string>
+    <string name="only_favorites">Лише улюблені</string>
+    <string name="only_cooked">Уже готувалося</string>
+
+    <!-- Час -->
+    <string name="time_min">%1$d хв</string>
+    <string name="time_hour">%1$d год</string>
+    <string name="time_hour_min">%1$d год %2$d хв</string>
+
+    <!-- Деталі -->
+    <string name="tab_overview">Огляд</string>
+    <string name="tab_ingredients">Інгредієнти</string>
+    <string name="tab_instructions">Приготування</string>
+    <string name="add_to_cart">В кошик</string>
+    <string name="start_cooking">Почати приготування</string>
+    <string name="section_description">Опис</string>
+    <string name="section_notes">Нотатки</string>
+    <string name="no_description">Опису немає</string>
+    <string name="no_ingredients">Інгредієнтів немає</string>
+    <string name="no_steps">Кроків немає</string>
+    <string name="delete_recipe_title">Видалити рецепт?</string>
+    <string name="delete_recipe_text">Рецепт «%1$s» буде видалено разом із фото. Цю дію не можна скасувати.</string>
+    <string name="recipe_deleted">Рецепт видалено</string>
+    <string name="export_pdf">Експортувати в PDF</string>
+    <string name="pdf_label">PDF</string>
+    <string name="pdf_dialog_title">PDF з рецептом</string>
+    <string name="pdf_dialog_text">Гарна сторінка з фото, інгредієнтами та кроками — зручно друкувати й надсилати.</string>
+    <string name="pdf_save">Зберегти у файл</string>
+    <string name="pdf_share">Надіслати</string>
+    <string name="pdf_saved">PDF збережено</string>
+    <string name="pdf_failed">Не вдалося створити PDF</string>
+    <string name="cooked_marked">Записано в лічильник приготувань</string>
+    <string name="cart_conflict_title">Деякі продукти вже є в кошику</string>
+    <string name="cart_conflict_hint">Об\'єднати кількість чи залишити окремо?</string>
+    <string name="merge_quantity">Об\'єднати кількість</string>
+    <string name="keep_separate">Залишити окремо</string>
+
+    <!-- Форма -->
+    <string name="new_recipe">Новий рецепт</string>
+    <string name="edit_recipe">Редагувати рецепт</string>
+    <string name="field_title">Назва рецепта</string>
+    <string name="field_category">Категорії</string>
+    <string name="field_time">Час, хв</string>
+    <string name="field_temperature">Температура, °C</string>
+    <string name="temperature_format">%1$d °C</string>
+    <string name="err_temperature">Від 1 до 400 °C</string>
+    <string name="field_description">Короткий опис</string>
+    <string name="field_notes">Нотатки</string>
+    <string name="section_ingredients">Інгредієнти</string>
+    <string name="section_steps">Кроки приготування</string>
+    <string name="ingredient_name">Назва</string>
+    <string name="ingredient_quantity">Кількість</string>
+    <string name="ingredient_unit">Одиниця</string>
+    <string name="add_ingredient">Додати інгредієнт</string>
+    <string name="remove_ingredient">Видалити інгредієнт</string>
+    <string name="step_number">Крок %1$d</string>
+    <string name="step_hint">Опишіть, що потрібно зробити</string>
+    <string name="add_step">Додати крок</string>
+    <string name="remove_step">Видалити крок</string>
+    <string name="photo_add">Додати фото</string>
+    <string name="photo_change">Змінити фото</string>
+    <string name="photo_remove">Прибрати фото</string>
+    <string name="photo_failed">Не вдалося додати фото</string>
+    <string name="err_title">Введіть назву рецепта</string>
+    <string name="err_category">Оберіть хоча б одну категорію</string>
+    <string name="err_ingredients">Додайте хоча б один інгредієнт</string>
+    <string name="err_ingredient_name">Введіть назву інгредієнта</string>
+    <string name="err_quantity">Введіть число, наприклад 1,5 або 1/2</string>
+    <string name="err_steps">Додайте хоча б один крок</string>
+    <string name="err_step_text">Опишіть крок</string>
+    <string name="err_time">Введіть ціле число хвилин</string>
+    <string name="recipe_saved">Рецепт збережено</string>
+    <string name="discard_title">Вийти без збереження?</string>
+    <string name="discard_text">Внесені зміни буде втрачено.</string>
+    <string name="discard_confirm">Вийти</string>
+    <string name="keep_editing">Залишитись</string>
+
+    <!-- Приготування -->
+    <string name="step_of">Крок %1$d з %2$d</string>
+    <string name="back">Назад</string>
+    <string name="next">Далі</string>
+    <string name="cooked_title">Страву приготовано!</string>
+    <string name="cooked_text">Смачного! Натисніть «Готово!», щоб додати приготування до лічильника.</string>
+    <string name="cd_exit_cooking">Вийти з режиму приготування</string>
+
+    <!-- Кошик -->
+    <string name="cart_title">Мій кошик</string>
+    <string name="add_product">Додати продукт</string>
+    <string name="add">Додати</string>
+    <string name="bought">Куплено</string>
+    <string name="clear_cart">Очистити кошик</string>
+    <string name="clear_cart_title">Очистити кошик?</string>
+    <string name="clear_cart_text">Усі продукти буде видалено з кошика. Рецепти не зміняться.</string>
+    <string name="cart_empty_title">Кошик порожній</string>
+    <string name="cart_empty_text">Додайте інгредієнти з рецепта або впишіть продукт вручну.</string>
+    <string name="cart_item_deleted">Продукт видалено</string>
+    <string name="cart_other_group">Інше</string>
+    <string name="cart_exists_title">Такий продукт уже є</string>
+    <string name="cart_exists_text">«%1$s» уже є в кошику. Що зробити?</string>
+    <string name="cd_edit_quantity">Змінити кількість</string>
+    <string name="cd_delete">Видалити</string>
+
+    <!-- Улюблені -->
+    <string name="favorites_title">Улюблені</string>
+    <string name="empty_favorites_title">Поки немає улюблених</string>
+    <string name="empty_favorites_text">Натисніть ❤ на картці рецепта, і він з\'явиться тут.</string>
+    <string name="empty_favorites_action">До рецептів</string>
+    <string name="cd_clear_favorites">Очистити улюблені</string>
+    <string name="clear_favorites_title">Видалити всі улюблені?</string>
+    <string name="clear_favorites_text">Цю дію не можна скасувати</string>
+    <string name="favorites_cleared">Улюблені очищено. Самі рецепти залишилися.</string>
+
+    <!-- Налаштування -->
+    <string name="settings_title">Налаштування</string>
+    <string name="theme">Тема</string>
+    <string name="theme_auto">Автоматична</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="data_section">Перенесення даних</string>
+    <string name="data_text">Збережіть усі рецепти разом із фото в один файл — так їх можна перенести на інший телефон або зберегти як резервну копію.</string>
+    <string name="export_data">Експортувати</string>
+    <string name="import_data">Імпортувати</string>
+    <string name="share_file">Надіслати файлом</string>
+    <string name="working">Зачекайте…</string>
+    <string name="export_done">Файл збережено</string>
+    <string name="export_failed">Не вдалося створити файл</string>
+    <string name="import_title">Як імпортувати?</string>
+    <string name="import_merge">Додати до наявних</string>
+    <string name="import_replace">Замінити всі рецепти</string>
+    <string name="import_replace_hint">Наявні рецепти й фото на цьому телефоні буде видалено.</string>
+    <string name="import_failed">Не вдалося прочитати файл. Переконайтеся, що це файл, створений у YuiPeachy.</string>
+
+    <!-- Одиниці -->
+    <string name="unit_g">г</string>
+    <string name="unit_kg">кг</string>
+    <string name="unit_ml">мл</string>
+    <string name="unit_l">л</string>
+    <string name="unit_tbsp">ст. л.</string>
+    <string name="unit_tsp">ч. л.</string>
+    <string name="unit_pcs">шт.</string>
+    <string name="unit_pinch">щіпка</string>
+    <string name="unit_glass">склянка</string>
+    <string name="unit_clove">зубчик</string>
+    <string name="unit_clove_fraction">зубчика</string>
+    <string name="unit_to_taste">за смаком</string>
+    <string name="unit_none">без одиниці</string>
+
+    <!-- Множина (uk: one / few / many / other) -->
+    <plurals name="cooked_times">
+        <item quantity="one">Приготовано %d раз</item>
+        <item quantity="few">Приготовано %d рази</item>
+        <item quantity="many">Приготовано %d разів</item>
+        <item quantity="other">Приготовано %d раза</item>
+    </plurals>
+    <plurals name="times_short">
+        <item quantity="one">%d раз</item>
+        <item quantity="few">%d рази</item>
+        <item quantity="many">%d разів</item>
+        <item quantity="other">%d раза</item>
+    </plurals>
+    <plurals name="steps_count">
+        <item quantity="one">%d крок</item>
+        <item quantity="few">%d кроки</item>
+        <item quantity="many">%d кроків</item>
+        <item quantity="other">%d кроку</item>
+    </plurals>
+    <plurals name="recipes_count">
+        <item quantity="one">%d рецепт</item>
+        <item quantity="few">%d рецепти</item>
+        <item quantity="many">%d рецептів</item>
+        <item quantity="other">%d рецепта</item>
+    </plurals>
+    <plurals name="ingredients_count">
+        <item quantity="one">%d інгредієнт</item>
+        <item quantity="few">%d інгредієнти</item>
+        <item quantity="many">%d інгредієнтів</item>
+        <item quantity="other">%d інгредієнта</item>
+    </plurals>
+    <plurals name="items_count">
+        <item quantity="one">%d позиція</item>
+        <item quantity="few">%d позиції</item>
+        <item quantity="many">%d позицій</item>
+        <item quantity="other">%d позиції</item>
+    </plurals>
+    <plurals name="found_recipes">
+        <item quantity="one">Знайдено %d рецепт</item>
+        <item quantity="few">Знайдено %d рецепти</item>
+        <item quantity="many">Знайдено %d рецептів</item>
+        <item quantity="other">Знайдено %d рецепта</item>
+    </plurals>
+    <plurals name="ingredients_added">
+        <item quantity="one">У кошик додано %d інгредієнт</item>
+        <item quantity="few">У кошик додано %d інгредієнти</item>
+        <item quantity="many">У кошик додано %d інгредієнтів</item>
+        <item quantity="other">У кошик додано %d інгредієнта</item>
+    </plurals>
+    <plurals name="cart_conflict_text">
+        <item quantity="one">%d продукт уже є в кошику.</item>
+        <item quantity="few">%d продукти вже є в кошику.</item>
+        <item quantity="many">%d продуктів уже є в кошику.</item>
+        <item quantity="other">%d продукту вже є в кошику.</item>
+    </plurals>
+    <plurals name="import_found">
+        <item quantity="one">У файлі знайдено %d рецепт.</item>
+        <item quantity="few">У файлі знайдено %d рецепти.</item>
+        <item quantity="many">У файлі знайдено %d рецептів.</item>
+        <item quantity="other">У файлі знайдено %d рецепта.</item>
+    </plurals>
+    <plurals name="import_added">
+        <item quantity="one">Додано %d рецепт</item>
+        <item quantity="few">Додано %d рецепти</item>
+        <item quantity="many">Додано %d рецептів</item>
+        <item quantity="other">Додано %d рецепта</item>
+    </plurals>
+    <plurals name="import_skipped">
+        <item quantity="one">%d уже був на телефоні</item>
+        <item quantity="few">%d уже були на телефоні</item>
+        <item quantity="many">%d уже були на телефоні</item>
+        <item quantity="other">%d уже було на телефоні</item>
+    </plurals>
+    <plurals name="export_count">
+        <item quantity="one">Збережено %d рецепт</item>
+        <item quantity="few">Збережено %d рецепти</item>
+        <item quantity="many">Збережено %d рецептів</item>
+        <item quantity="other">Збережено %d рецепта</item>
+    </plurals>
+    <plurals name="unit_pinch_plural">
+        <item quantity="one">щіпка</item>
+        <item quantity="few">щіпки</item>
+        <item quantity="many">щіпок</item>
+        <item quantity="other">щіпки</item>
+    </plurals>
+    <plurals name="unit_glass_plural">
+        <item quantity="one">склянка</item>
+        <item quantity="few">склянки</item>
+        <item quantity="many">склянок</item>
+        <item quantity="other">склянки</item>
+    </plurals>
+    <plurals name="unit_clove_plural">
+        <item quantity="one">зубчик</item>
+        <item quantity="few">зубчики</item>
+        <item quantity="many">зубчиків</item>
+        <item quantity="other">зубчика</item>
+    </plurals>
+</resources>
